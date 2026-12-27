@@ -8,7 +8,9 @@ Search 600 fictional Indian companies by **current name**, **former name**, or *
 
 ## Live link
 
-Deployment is intentionally left as the final public step. After deploying to Vercel, Netlify, or GitHub Pages, replace this section with the public URL and verify it in an incognito window.
+**https://filesure-company-search-delta.vercel.app/**
+
+Public production deployment on Vercel. No sign-in is required.
 
 ## What it does
 
@@ -155,9 +157,9 @@ The page discloses in the footer that the dataset is fictional. No company fact 
 
 AI tools were used as required by the brief. Before final submission:
 
-- [ ] Deploy the page to a free public host
-- [ ] Push the public GitHub repository
-- [ ] Add every genuine, unedited AI conversation as Markdown in `ai-chats/`
+- [x] Deploy the page to a free public host
+- [x] Push the public GitHub repository
+- [ ] Refresh the genuine, unedited AI conversation export in `ai-chats/` immediately before final submission and add any AI chats outside Muse
 - [ ] Verify each AI-chat export opens and contains the candidate's messages in full
 - [ ] Record the approximately five-minute unscripted video
 - [ ] Submit live link, repository, AI chats, and video before the deadline
